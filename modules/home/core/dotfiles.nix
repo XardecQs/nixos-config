@@ -3,7 +3,6 @@
   lib,
   config,
   vars,
-  host,
   ...
 }:
 let
@@ -47,17 +46,9 @@ in
         };
       })
       (lib.mkIf cfg.code.enable {
-        home.file.".config/Code/User/settings.json".text =
-          builtins.replaceStrings
-            [
-              "@FLAKE@"
-              "@HOST@"
-            ]
-            [
-              "${config.home.homeDirectory}/${vars.flakeSubpath}"
-              host.hostname
-            ]
-            (builtins.readFile ./dotfiles/config/code/settings.json.tmpl);
+        home.file.".config/Code/User/settings.json".source =
+          config.lib.file.mkOutOfStoreSymlink
+            "${config.home.homeDirectory}/${vars.flakeSubpath}/modules/home/core/dotfiles/config/code/settings.json";
       })
       (lib.mkIf cfg.xdgUserDirs.enable {
         xdg.userDirs = {
