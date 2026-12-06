@@ -1,5 +1,10 @@
 { host, ... }:
 {
+  programs.sway-nix = {
+    enable = true;
+    localPath = "/home/xardec/Proyectos/GitHub/sway";
+  };
+
   programs.unmined.enable = true;
 
   modulos.home = {

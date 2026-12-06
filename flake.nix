@@ -45,6 +45,11 @@
       url = "git+file:///home/xardec/Proyectos/Nix/Heronite";
       inputs.nixpkgs.follows = "nixpkgs-stable";
     };
+    sway = {
+      # local: configuración de Sway autocontenida y su módulo HM.
+      url = "git+file:///home/xardec/Proyectos/GitHub/sway";
+      inputs.nixpkgs.follows = "nixpkgs-stable";
+    };
     nix-index-database = {
       url = "github:nix-community/nix-index-database";
       inputs.nixpkgs.follows = "nixpkgs-stable";
@@ -147,6 +152,7 @@
                 };
                 sharedModules = [
                   ./modules/home
+                  inputs.sway.homeManagerModules.default
                   inputs.unmined-nix.homeManagerModules.default
                   inputs.nix-flatpak.homeManagerModules.nix-flatpak
                 ];
