@@ -47,8 +47,7 @@ in
       })
       (lib.mkIf cfg.code.enable {
         home.file.".config/Code/User/settings.json".source =
-          config.lib.file.mkOutOfStoreSymlink
-            "${config.home.homeDirectory}/${vars.flakeSubpath}/modules/home/core/dotfiles/config/code/settings.json";
+          config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/${vars.flakeSubpath}/modules/home/core/dotfiles/config/code/settings.json";
       })
       (lib.mkIf cfg.xdgUserDirs.enable {
         xdg.userDirs = {
