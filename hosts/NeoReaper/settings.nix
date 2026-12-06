@@ -64,7 +64,7 @@
       homeEstado = {
         enable = true;
         user = "xardec";
-        dryRun = false;
+        dryRun = true;
         # La allowlist vive en users/xardec/home-allowlist.nix (la inyecta el flake).
       };
 

@@ -40,6 +40,11 @@
       url = "git+file:///home/xardec/Proyectos/GitHub/horizon-nix";
       inputs.nixpkgs.follows = "nixpkgs-stable";
     };
+    heronite-nix = {
+      # local: Heronite empaquetado desde su binario precompilado y su módulo HM.
+      url = "git+file:///home/xardec/Proyectos/Nix/Heronite";
+      inputs.nixpkgs.follows = "nixpkgs-stable";
+    };
     nix-index-database = {
       url = "github:nix-community/nix-index-database";
       inputs.nixpkgs.follows = "nixpkgs-stable";

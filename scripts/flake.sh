@@ -37,6 +37,7 @@ fi
 extra=("$@")
 
 local_repos="${HOME}/Proyectos/GitHub"
+heronite_repo="${HOME}/Proyectos/Nix/Heronite"
 
 overrides=()
 [[ -d "${local_repos}/font-collection/.git" ]] ||
@@ -58,6 +59,10 @@ case "$action" in
         exit 1
       fi
     done
+    if [[ ! -d "${heronite_repo}/.git" ]]; then
+      printf 'Falta %s (repo local git+file de heronite-nix).\n' "${heronite_repo}" >&2
+      exit 1
+    fi
     if command -v home-audit >/dev/null 2>&1; then
       audit="$(home-audit || true)"
       if [[ -n "$audit" ]]; then

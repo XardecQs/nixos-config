@@ -132,17 +132,37 @@
         ]
       },
       "locked": {
-        "lastModified": 1794152415,
-        "narHash": "sha256-QMcluV/cvEp7+8mh02374Tr25VQLT6D721WCaJW9VVo=",
+        "lastModified": 1795277165,
+        "narHash": "sha256-iIkFjZcKNlR4DSm8c6uYM48yfWa9pV5wpPM5N7sdEqM=",
         "ref": "refs/heads/main",
-        "rev": "b0fc0818516f63347e2d3c786912c24a37663550",
-        "revCount": 161,
+        "rev": "1aaad4c728a9de3674b121f20faf0f2ca217b007",
+        "revCount": 162,
         "type": "git",
         "url": "file:///home/xardec/Proyectos/GitHub/samt-nix"
       },
       "original": {
         "type": "git",
         "url": "file:///home/xardec/Proyectos/GitHub/samt-nix"
+      }
+    },
+    "heronite-nix": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs-stable"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796240500,
+        "narHash": "sha256-uLp0qpVaWE8qbZARnf1QyHkseMxBdBX6FNnlP6wiqXs=",
+        "ref": "refs/heads/main",
+        "rev": "85758f97858f7fa7291e286adb8b6c622451ccba",
+        "revCount": 2,
+        "type": "git",
+        "url": "file:///home/xardec/Proyectos/Nix/Heronite"
+      },
+      "original": {
+        "type": "git",
+        "url": "file:///home/xardec/Proyectos/Nix/Heronite"
       }
     },
     "home-manager": {
@@ -334,6 +354,7 @@
         "elyprismlauncher": "elyprismlauncher",
         "font-collection": "font-collection",
         "gta-mo": "gta-mo",
+        "heronite-nix": "heronite-nix",
         "home-manager": "home-manager_2",
         "horizon-nix": "horizon-nix",
         "iconos": "iconos",

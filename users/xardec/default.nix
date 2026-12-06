@@ -25,67 +25,8 @@
 
       dingWidgets = {
         enable = true;
-        stateMode = "merge";
-
-        instances = [
-          {
-            instanceId = "decl-cava";
-            widgetId = "cava.horizontal";
-            kind = "html";
-            monitorIndex = 0;
-            normX = 0.02;
-            normY = 0.03;
-            width = 480;
-            height = 160;
-            pinned = false;
-            webConsent = true;
-            backendConsent = true;
-            config = {
-              barColor = "#31e6ff";
-              barColor2 = "#8a5cff";
-              bgAlpha = 0.18;
-              showPeaks = true;
-            };
-          }
-          {
-            instanceId = "decl-now-playing";
-            widgetId = "now-playing.cava";
-            kind = "html";
-            monitorIndex = 0;
-            normX = 0.02;
-            normY = 0.26;
-            width = 480;
-            height = 200;
-            pinned = false;
-            webConsent = true;
-            backendConsent = true;
-            config = {
-              accent = "#31e6ff";
-              showSpectrum = true;
-            };
-          }
-          {
-            instanceId = "decl-command-deck";
-            widgetId = "command.deck";
-            kind = "html";
-            monitorIndex = 0;
-            normX = 0.7;
-            normY = 0.03;
-            width = 380;
-            height = 280;
-            pinned = false;
-            webConsent = true;
-            backendConsent = true;
-            config = {
-              enabledActions = [
-                "rebuild"
-                "gwal-random"
-                "ordenar"
-                "home-audit"
-              ];
-            };
-          }
-        ];
+        showDesktopWidgets = false;
+        instances = [ ];
       };
 
       gwal = {
@@ -123,6 +64,7 @@
 
     apps = {
       artcraft.enable = true;
+      heronite.enable = true;
       horizon.enable = true;
       obs.enable = true;
       flatpak = {
@@ -151,7 +93,7 @@
       syncthing = {
         enable = true;
         deviceName = "Redmi Note 10 Pro";
-        deviceId = "ER73BNF-I5V5D4M-IOITMSU-4JQTRS5-PN7EIPR-3CXF2KN-FMHN3MI-6VIPAAW";
+        deviceId = "JFRPD76-53FMBFL-JZLD7RD-JPEQCW3-TXDUXOJ-FM6TRGH-TTBDQ2F-BUVYSQH";
         folders = [
           {
             name = "Kotatsu";

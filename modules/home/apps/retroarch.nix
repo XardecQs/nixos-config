@@ -23,10 +23,12 @@ in
         dolphin
         ppsspp
         swanstation
+        melondsds
       ])
       ++ [
         pkgs.xemu
         pkgs.pcsx2
+        pkgs.melonds
       ];
     home.file.".config/retroarch/cores" = {
       source = "${config.home.path}/lib/retroarch/cores";
