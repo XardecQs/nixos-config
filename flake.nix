@@ -130,6 +130,7 @@
             ./hosts/${hostname}
             inputs.font-collection.nixosModules.default
             inputs.iconos.nixosModules.default
+            inputs.sway.nixosModules.default
             inputs.preservation.nixosModules.default
             inputs.agenix.nixosModules.default
             home-manager.nixosModules.home-manager
