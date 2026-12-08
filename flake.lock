@@ -374,11 +374,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796602067,
-        "narHash": "sha256-u8zt2rfM2O/jXkq6fn1vGf48HBLDruk3FeMPJixc9wk=",
+        "lastModified": 1796704640,
+        "narHash": "sha256-YNYcEBfoTfxAsM9qFdUQ7lEWUb8HE/7YJ6bRLXb1YS0=",
         "ref": "refs/heads/main",
-        "rev": "dc173aaedaf83f752d77695630af7ac87fbe5b7a",
-        "revCount": 21,
+        "rev": "203143c3c6812b4ccfe865a5ff3df70f910718fc",
+        "revCount": 22,
         "type": "git",
         "url": "file:///home/xardec/Proyectos/GitHub/sway"
       },
