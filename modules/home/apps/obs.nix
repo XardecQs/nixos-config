@@ -11,8 +11,8 @@ in
   options.modulos.home.apps.obs = {
     enable = lib.mkEnableOption "OBS Studio";
 
-    # El plugin de atajos globales de Wayland aún no está en nixpkgs-stable
-    # (26.05), así que OBS y sus plugins salen de unstable.
+    # OBS sale de unstable. Se omite el plugin de hotkeys Wayland
+    # (obs-wayland-hotkeys) porque Sway no implementa GlobalShortcuts.
     package = lib.mkOption {
       type = lib.types.package;
       default = pkgs.unstable.obs-studio;
@@ -21,7 +21,7 @@ in
 
     plugins = lib.mkOption {
       type = lib.types.listOf lib.types.package;
-      default = [ pkgs.unstable.obs-studio-plugins.obs-wayland-hotkeys ];
+      default = [ ];
       description = "Plugins de OBS Studio a instalar.";
       example = lib.literalExpression "[ pkgs.unstable.obs-studio-plugins.obs-backgroundremoval ]";
     };
