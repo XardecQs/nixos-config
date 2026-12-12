@@ -14,13 +14,17 @@ let
     "lightcraft"
     "pdfcraft"
     "effectcraft"
+    "anicraft"
     "designcraft"
     "figcraft"
+    "texturecraft"
+    "materialcraft"
     "wordcraft"
     "soundcraft"
     "deckcraft"
     "cadcraft"
     "gridcraft"
+    "craft-anything"
   ];
 in
 {

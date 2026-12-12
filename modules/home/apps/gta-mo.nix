@@ -54,6 +54,12 @@ in
   };
 
   config = lib.mkIf cfg.enable {
+    # gta-mo copia el prefijo a un tmpfs. /dev/shm no lo puede compartir
+    # pressure-vessel (umu), así que se usa el tmpfs de /run/user, que sí
+    # puede montar en el contenedor. Si no cabe, gta-mo vuelve al disco.
+    home.sessionVariables.GTA_MO_RAM_DIR = "$XDG_RUNTIME_DIR/gta-mo";
+    systemd.user.sessionVariables.GTA_MO_RAM_DIR = "/run/user/1000/gta-mo";
+
     programs.gta-mo = {
       enable = true;
       enableGui = true;

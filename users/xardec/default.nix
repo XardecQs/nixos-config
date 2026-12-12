@@ -63,15 +63,26 @@
           "Juegos/Minecraft" = "folder-minecraft";
           "Virtualizacion" = "folder-virt";
           "Archivo" = "folder-archive";
+          "Proyectos/Nix" = "folder-nix";
         };
       };
     };
 
     apps = {
-      artcraft.enable = true;
+      artcraft = {
+        enable = true;
+        apps = [
+          "photocraft"
+          "filmcraft"
+          "vectorcraft"
+          "pdfcraft"
+         ];
+      };
       heronite.enable = true;
       horizon.enable = true;
       obs.enable = true;
+      openhome.enable = true;
+      pkvault.enable = true;
       flatpak = {
         enable = true;
         packages = [

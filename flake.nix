@@ -27,22 +27,39 @@
     };
     artcraft-nix = {
       # local: repo ya commiteado; se publicará en GitHub más adelante.
-      url = "git+file:///home/xardec/Proyectos/GitHub/artcraft-nix";
+      url = "git+file:///home/xardec/Proyectos/Nix/artcraft-nix";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
     unmined-nix = {
       # local: empaquetado propio de uNmINeD (GUI + CLI) y su módulo HM.
-      url = "git+file:///home/xardec/Proyectos/GitHub/unmined-nix";
+      url = "git+file:///home/xardec/Proyectos/Nix/unmined-nix";
       inputs.nixpkgs.follows = "nixpkgs-stable";
     };
     horizon-nix = {
       # local: launcher de Horizon empaquetado y su módulo HM.
-      url = "git+file:///home/xardec/Proyectos/GitHub/horizon-nix";
+      url = "git+file:///home/xardec/Proyectos/Nix/horizon-nix";
       inputs.nixpkgs.follows = "nixpkgs-stable";
     };
     heronite-nix = {
       # local: Heronite empaquetado desde su binario precompilado y su módulo HM.
       url = "git+file:///home/xardec/Proyectos/Nix/Heronite";
+      inputs.nixpkgs.follows = "nixpkgs-stable";
+    };
+    lucidglyph = {
+      # local: adaptación flake del script upstream; la fuente se fija en
+      # lucidglyph/pkgs/sources.nix. Actualizar: pull del clon + bump de
+      # rev/hash en sources.nix, y luego `just update lucidglyph`.
+      url = "git+file:///home/xardec/Proyectos/Nix/lucidglyph";
+      inputs.nixpkgs.follows = "nixpkgs-stable";
+    };
+    pkvault = {
+      # local: PKVault empaquetado desde su binario precompilado y su módulo HM.
+      url = "git+file:///home/xardec/Proyectos/Nix/PKVault";
+      inputs.nixpkgs.follows = "nixpkgs-stable";
+    };
+    openhome = {
+      # local: OpenHome empaquetado desde su .deb precompilado y su módulo HM.
+      url = "git+file:///home/xardec/Proyectos/Nix/OpenHome";
       inputs.nixpkgs.follows = "nixpkgs-stable";
     };
     sway = {

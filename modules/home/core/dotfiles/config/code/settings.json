@@ -147,4 +147,13 @@
   "window.commandCenter": false,
   "makefile.configureOnOpen": true,
   // --- a ---
+  "files.associations": {
+    "**/sway/config": "i3",
+    "**/sway/config.d/*": "i3"
+  },
+  "[i3]": {
+    "editor.wordBasedSuggestions": "currentDocument",
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true
+  }
 }

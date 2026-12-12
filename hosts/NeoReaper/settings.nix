@@ -74,6 +74,7 @@
           kernelPackage = pkgs.linuxPackages_latest;
         };
         fonts.enable = true;
+        lucidglyph.enable = true;
         general.enable = true;
         locate.enable = true;
         nix.enable = true;

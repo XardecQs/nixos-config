@@ -71,6 +71,7 @@ in
             la = "lsd -a";
             lla = "lsd -la";
             lt = "lsd --tree";
+            l1 = "ls -1";
             catt = "bat --style=plain";
             grep = "grep --color=auto";
             diff = "diff --color=auto";

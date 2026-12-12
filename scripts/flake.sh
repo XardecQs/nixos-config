@@ -37,7 +37,11 @@ fi
 extra=("$@")
 
 local_repos="${HOME}/Proyectos/GitHub"
+nix_repos="${HOME}/Proyectos/Nix"
 heronite_repo="${HOME}/Proyectos/Nix/Heronite"
+lucidglyph_repo="${HOME}/Proyectos/Nix/lucidglyph"
+pkvault_repo="${HOME}/Proyectos/Nix/PKVault"
+openhome_repo="${HOME}/Proyectos/Nix/OpenHome"
 
 overrides=()
 [[ -d "${local_repos}/font-collection/.git" ]] ||
@@ -52,15 +56,27 @@ case "$action" in
     exec nix flake check --no-build --no-write-lock-file "${overrides[@]}" "$repo"
     ;;
   switch | boot | test | build)
-    for dep in artcraft-nix horizon-nix; do
-      if [[ ! -d "${local_repos}/${dep}" ]]; then
+    for dep in artcraft-nix horizon-nix unmined-nix; do
+      if [[ ! -d "${nix_repos}/${dep}" ]]; then
         printf 'Falta %s (repo local git+file de %s). Cópialo o clónalo antes de reconstruir.\n' \
-          "${local_repos}/${dep}" "$dep" >&2
+          "${nix_repos}/${dep}" "$dep" >&2
         exit 1
       fi
     done
     if [[ ! -d "${heronite_repo}/.git" ]]; then
       printf 'Falta %s (repo local git+file de heronite-nix).\n' "${heronite_repo}" >&2
+      exit 1
+    fi
+    if [[ ! -d "${lucidglyph_repo}/.git" ]]; then
+      printf 'Falta %s (repo local git+file de lucidglyph).\n' "${lucidglyph_repo}" >&2
+      exit 1
+    fi
+    if [[ ! -d "${pkvault_repo}/.git" ]]; then
+      printf 'Falta %s (repo local git+file de pkvault).\n' "${pkvault_repo}" >&2
+      exit 1
+    fi
+    if [[ ! -d "${openhome_repo}/.git" ]]; then
+      printf 'Falta %s (repo local git+file de openhome).\n' "${openhome_repo}" >&2
       exit 1
     fi
     if command -v home-audit >/dev/null 2>&1; then

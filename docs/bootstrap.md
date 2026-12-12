@@ -7,16 +7,17 @@ git clone git@github.com:XardecQs/nixos-config.git ~/Proyectos/GitHub/nixos-conf
 cd ~/Proyectos/GitHub/nixos-config
 ```
 
-## 2. Inputs locales (font-collection / gta-mo / iconos / artcraft-nix / unmined-nix / horizon-nix)
+## 2. Inputs locales (font-collection / gta-mo / iconos / artcraft-nix / unmined-nix / horizon-nix / sway)
 
-Por defecto el flake usa seis inputs locales:
+Por defecto el flake usa siete inputs locales:
 
 - `font-collection` → `~/Proyectos/GitHub/font-collection` (repo pesado; se usa en local por velocidad).
 - `gta-mo` → `~/Proyectos/GitHub/samt-nix` (en desarrollo; commits locales).
 - `iconos` → `~/Proyectos/GitHub/iconos` (pack de iconos en desarrollo; commits locales).
-- `artcraft-nix` → `~/Proyectos/GitHub/artcraft-nix` (input `git+file:`; repo local commiteado, aún sin remoto).
-- `unmined-nix` → `~/Proyectos/GitHub/unmined-nix` (input `git+file:`; paquete y módulo HM de uNmINeD).
-- `horizon-nix` → `~/Proyectos/GitHub/horizon-nix` (input `git+file:`; launcher y módulo HM de Horizon).
+- `artcraft-nix` → `~/Proyectos/Nix/artcraft-nix` (input `git+file:`; repo local commiteado, aún sin remoto).
+- `unmined-nix` → `~/Proyectos/Nix/unmined-nix` (input `git+file:`; paquete y módulo HM de uNmINeD).
+- `horizon-nix` → `~/Proyectos/Nix/horizon-nix` (input `git+file:`; launcher y módulo HM de Horizon).
+- `sway` → `~/Proyectos/GitHub/sway` (configuración de Sway autocontenida y su módulo HM).
 
 En una máquina sin los tres primeros repos, se sustituyen por GitHub con `--override-input`:
 
@@ -28,7 +29,7 @@ nh os switch ~/Proyectos/GitHub/nixos-config -- \
 ```
 
 `artcraft-nix`, `unmined-nix` y `horizon-nix` todavía no tienen remoto: mantén sus
-repos locales en `~/Proyectos/GitHub/`. Cuando se publiquen, sustituye cada input por
+repos locales en `~/Proyectos/Nix/`. Cuando se publiquen, sustituye cada input por
 su URL de GitHub y ejecuta `nix flake update <input>`.
 
 La función `rebuild` del zsh (y `just switch`) hace la detección automática de los tres

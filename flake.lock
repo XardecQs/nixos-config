@@ -30,17 +30,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1792514319,
-        "narHash": "sha256-rzXHBFWxWwXt7ceFllVP0DsWaS6Z8D/5Ni09uL5XdeQ=",
+        "lastModified": 1797051136,
+        "narHash": "sha256-qmHHzCJ/tib0tSb538ee+oWrcsnIQoV5cfnIsxGMR3o=",
         "ref": "refs/heads/main",
-        "rev": "fc8315e1a2145d8db139c83d139907719e43074c",
-        "revCount": 5,
+        "rev": "05c86ef3925a7946f37c0b7d6a1134f7b154cc2c",
+        "revCount": 11,
         "type": "git",
-        "url": "file:///home/xardec/Proyectos/GitHub/artcraft-nix"
+        "url": "file:///home/xardec/Proyectos/Nix/artcraft-nix"
       },
       "original": {
         "type": "git",
-        "url": "file:///home/xardec/Proyectos/GitHub/artcraft-nix"
+        "url": "file:///home/xardec/Proyectos/Nix/artcraft-nix"
       }
     },
     "crane": {
@@ -152,11 +152,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796240500,
-        "narHash": "sha256-uLp0qpVaWE8qbZARnf1QyHkseMxBdBX6FNnlP6wiqXs=",
+        "lastModified": 1796855922,
+        "narHash": "sha256-OcZS2nHV+cmlEHRFCgM5J+X+HWywvgVvbL1Jh0ASOiY=",
         "ref": "refs/heads/main",
-        "rev": "85758f97858f7fa7291e286adb8b6c622451ccba",
-        "revCount": 2,
+        "rev": "011b0af4d09d8dfccfb2d091354692c348a70fc9",
+        "revCount": 3,
         "type": "git",
         "url": "file:///home/xardec/Proyectos/Nix/Heronite"
       },
@@ -220,11 +220,11 @@
         "rev": "c074034f18d8a46a49944c999ab04dadb122e290",
         "revCount": 2,
         "type": "git",
-        "url": "file:///home/xardec/Proyectos/GitHub/horizon-nix"
+        "url": "file:///home/xardec/Proyectos/Nix/horizon-nix"
       },
       "original": {
         "type": "git",
-        "url": "file:///home/xardec/Proyectos/GitHub/horizon-nix"
+        "url": "file:///home/xardec/Proyectos/Nix/horizon-nix"
       }
     },
     "iconos": {
@@ -234,11 +234,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1791077388,
-        "narHash": "sha256-GvUTV02bRfdXp/1m4dbzCpMi/umQZbTQBVKF9698Js0=",
+        "lastModified": 1797054832,
+        "narHash": "sha256-wgQooiufOGZjfXgPZM9kwGwP+a5oRTvy1ey2M8JWins=",
         "ref": "refs/heads/main",
-        "rev": "7a51813958e12180446db3665c9180e5fb6a74d3",
-        "revCount": 17,
+        "rev": "2ae6062186f70b8064079e0ed80bf11e8f2d36c5",
+        "revCount": 39,
         "type": "git",
         "url": "file:///home/xardec/Proyectos/GitHub/iconos"
       },
@@ -261,6 +261,26 @@
         "owner": "PrismLauncher",
         "repo": "libnbtplusplus",
         "type": "github"
+      }
+    },
+    "lucidglyph": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs-stable"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796573346,
+        "narHash": "sha256-9FThQKIOaw/hv9XsBjXSLT1ECoZR0H4yOUkeXBpxLwc=",
+        "ref": "refs/heads/main",
+        "rev": "b17e9d8453b9b63b6654878ec6b48858c37fc763",
+        "revCount": 2,
+        "type": "git",
+        "url": "file:///home/xardec/Proyectos/Nix/lucidglyph"
+      },
+      "original": {
+        "type": "git",
+        "url": "file:///home/xardec/Proyectos/Nix/lucidglyph"
       }
     },
     "nix-flatpak": {
@@ -331,6 +351,46 @@
         "type": "github"
       }
     },
+    "openhome": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs-stable"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796739004,
+        "narHash": "sha256-WJtQu3tCnmU7wlfgmFjLitCGiC6+SiS81Y4U0VQNYsk=",
+        "ref": "refs/heads/main",
+        "rev": "3872225114a1f788c7cc9229c544ad4860acf3d1",
+        "revCount": 1,
+        "type": "git",
+        "url": "file:///home/xardec/Proyectos/Nix/OpenHome"
+      },
+      "original": {
+        "type": "git",
+        "url": "file:///home/xardec/Proyectos/Nix/OpenHome"
+      }
+    },
+    "pkvault": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs-stable"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796699969,
+        "narHash": "sha256-xjIVeZ5Fgk2osXCPrBLaXf2uG06kITZmHPLH5f3O/cY=",
+        "ref": "refs/heads/main",
+        "rev": "c501ca3b98292e7e135b3f3f805927cae0e51566",
+        "revCount": 3,
+        "type": "git",
+        "url": "file:///home/xardec/Proyectos/Nix/PKVault"
+      },
+      "original": {
+        "type": "git",
+        "url": "file:///home/xardec/Proyectos/Nix/PKVault"
+      }
+    },
     "preservation": {
       "locked": {
         "lastModified": 1757436102,
@@ -358,10 +418,13 @@
         "home-manager": "home-manager_2",
         "horizon-nix": "horizon-nix",
         "iconos": "iconos",
+        "lucidglyph": "lucidglyph",
         "nix-flatpak": "nix-flatpak",
         "nix-index-database": "nix-index-database",
         "nixpkgs-stable": "nixpkgs-stable",
         "nixpkgs-unstable": "nixpkgs-unstable",
+        "openhome": "openhome",
+        "pkvault": "pkvault",
         "preservation": "preservation",
         "sway": "sway",
         "unmined-nix": "unmined-nix"
@@ -415,11 +478,11 @@
         "rev": "5e7443e737c456e3444afefdd9f89b1cf4f2eebe",
         "revCount": 1,
         "type": "git",
-        "url": "file:///home/xardec/Proyectos/GitHub/unmined-nix"
+        "url": "file:///home/xardec/Proyectos/Nix/unmined-nix"
       },
       "original": {
         "type": "git",
-        "url": "file:///home/xardec/Proyectos/GitHub/unmined-nix"
+        "url": "file:///home/xardec/Proyectos/Nix/unmined-nix"
       }
     }
   },
